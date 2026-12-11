@@ -8,11 +8,17 @@ I build independent software and engineering projects through **RSYMO**, with an
 
 [**RSYMO project website**](https://rsymo.com/) · [Public repositories](https://github.com/Aphexflip?tab=repositories) · [Why I build](WHY_I_BUILD.md)
 
-## Featured project in active development
+## Flagship systems
 
-### MARVEL LIVE | Autonomous AI universe
+| Project | Engineering focus | Status and access |
+| --- | --- | --- |
+| **Claude Pulse** | Local Claude Code observability, live event visualization, terminal activity and usage instrumentation. | [Demo](https://rsymo.com/pulse/) · [Public source](https://github.com/Aphexflip/pulse) |
+| **Reddit Pulse** | A separate Reddit intelligence and sentiment application, focused on turning community discussion into useful signals. | [Project website](https://pulse.rsymo.com/) · Private source |
+| **RSYMO Dashboard** | A unified dashboard and project headquarters for navigating the RSYMO ecosystem. Public presentation is separated from private operating controls. | [RSYMO](https://rsymo.com/) · [AI Command Center](https://rsymo.com/lab/) |
+| **MARVEL LIVE** | Experimental autonomous AI universe rendered through Discord. Design includes persistent characters, relationships, factions, an event ledger and continuous simulation. | Active development; private source. Continuous autonomous operation is a target, not a verified production claim. Unofficial fan project. |
+| **TASKMASTER** | The orchestration backbone intended to connect project execution, approvals, workflows, repository health and verification across the ecosystem. | Private operational system · [Public orchestration code sample](samples/rsymo-control-core/README.md) |
 
-An experimental persistent world simulation built around a Discord spectator experience. The architecture targets autonomous AI characters, evolving relationships and factions, durable world state and an event ledger, with a continuous cloud worker. The project is in active development; continuous autonomous operation is a goal, not a verified production claim. Unofficial fan project; not affiliated with Marvel. Source remains private while the simulation is stabilized.
+Claude Pulse and Reddit Pulse are independent products. The RSYMO Dashboard is the human-facing control surface; TASKMASTER is the execution and coordination layer. Integrations are being developed and validated incrementally.
 
 ## Selected public work
 
@@ -20,8 +26,6 @@ An experimental persistent world simulation built around a Discord spectator exp
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
-| **Pulse** | Claude Code session observability, event visualization, local dashboard and usage instrumentation. Early Windows release. | [Demo and overview](https://rsymo.com/pulse/) · [Source and installation](https://github.com/Aphexflip/pulse) |
-| **RSYMO Control** | Selected JavaScript orchestration modules for intent classification and payload normalization, with a standalone demonstration and tests. Not the full private system. | [Code sample](samples/rsymo-control-core/README.md) |
 | **Suno Surgery** | Browser extension and local Python/audio tools for targeted music editing without a private API. Experimental. | [Source](https://github.com/Aphexflip/suno-surgery) · [Engineering case study](https://github.com/Aphexflip/suno-surgery/blob/main/PORTFOLIO_CASE_STUDY.md) |
 
 [![Control sample tests](https://github.com/Aphexflip/Aphexflip/actions/workflows/sample-tests.yml/badge.svg)](https://github.com/Aphexflip/Aphexflip/actions/workflows/sample-tests.yml)
@@ -47,8 +51,6 @@ An experimental persistent world simulation built around a Discord spectator exp
 **Availability:** Source links identify public code. Application and preview links identify publicly accessible interfaces; their underlying repositories may remain private. These projects are at different levels of maturity.
 
 ## Current development
-
-**RSYMO and Taskmaster:** AI task orchestration and a modular software dashboard. Private development.
 
 **Multiplayer games:** TypeScript, WebSockets, and server controlled gameplay. Under review for public release.
 
