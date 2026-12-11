@@ -8,6 +8,12 @@ I build independent software and engineering projects through **RSYMO**, with an
 
 [**RSYMO project website**](https://rsymo.com/) · [Public repositories](https://github.com/Aphexflip?tab=repositories) · [Why I build](WHY_I_BUILD.md)
 
+## Featured project in active development
+
+### MARVEL LIVE | Autonomous AI universe
+
+An experimental persistent world simulation built around a Discord spectator experience. The architecture targets autonomous AI characters, evolving relationships and factions, durable world state and an event ledger, with a continuous cloud worker. The project is in active development; continuous autonomous operation is a goal, not a verified production claim. Unofficial fan project; not affiliated with Marvel. Source remains private while the simulation is stabilized.
+
 ## Selected public work
 
 ### AI and developer tools
@@ -43,8 +49,6 @@ I build independent software and engineering projects through **RSYMO**, with an
 ## Current development
 
 **RSYMO and Taskmaster:** AI task orchestration and a modular software dashboard. Private development.
-
-**Autonomous world simulation:** Experiments with persistent AI characters and evolving world state. Private development.
 
 **Multiplayer games:** TypeScript, WebSockets, and server controlled gameplay. Under review for public release.
 
